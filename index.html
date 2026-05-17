@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f8f9fa;
+            color: #212529;
+            line-height: 1.6;
+            margin: 0;
+            padding: 60px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 650px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            font-weight: 300;
+            font-size: 1.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 50px;
+            color: #1a1a1a;
+        }
+
+        h1::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 1px;
+            background-color: #999;
+            margin: 20px auto 0 auto;
+        }
+
+        .program-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .program-item {
+            margin-bottom: 35px;
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: #333;
+        }
+
+        .composer {
+            font-weight: 500;
+        }
+
+        .piece-title {
+            font-style: italic;
+        }
+
+        .performers {
+            list-style: none;
+            padding: 0;
+            margin: 8px 0 0 0;
+            font-size: 0.95rem;
+            color: #6c757d;
+        }
+
+        .performers li {
+            margin-bottom: 3px;
+        }
+
+        .program-item:not(:last-child)::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 1px;
+            background-color: #e0e0e0;
+            margin: 25px auto 0 auto;
+        }
+
+        .orchestra-link-heading {
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 60px;
+        }
+
+        .orchestra-link-heading a {
+            color: #495057;
+            text-decoration: none;
+            transition: color 0.2s ease, border-color 0.2s ease;
+            border-bottom: 1px solid #ced4da;
+            padding-bottom: 4px;
+        }
+
+        .orchestra-link-heading a:hover {
+            color: #1a1a1a;
+            border-bottom-color: #1a1a1a;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Tomaj György Bachelor Final Recital</h1>
+
+        <ul class="program-list">
+            <li class="program-item">
+                <span class="composer">Krzysztof Penderecki:</span>
+                <span class="piece-title">Prelude for Solo Clarinet</span>
+            </li>
+
+            <li class="program-item">
+                <span class="composer">Igor Stravinsky:</span>
+                <span class="piece-title">3 pieces for Clarinet Solo</span>
+            </li>
+
+            <li class="program-item">
+                <span class="composer">Béla Bartók:</span>
+                <span class="piece-title">Contrasts</span>
+                <ul class="performers">
+                    <li>Violin: Timotej Willewald</li>
+                    <li>Piano: Natasja Douma</li>
+                </ul>
+            </li>
+
+            <li class="program-item">
+                <span class="composer">Claude Debussy:</span>
+                <span class="piece-title">Premiere Rapsodie</span>
+                <ul class="performers">
+                    <li>Piano: Natasja Douma</li>
+                </ul>
+            </li>
+
+            <li class="program-item">
+                <span class="composer">Gioachino Rossini:</span>
+                <span class="piece-title">Introduction, Theme and Variations for Clarinet and Orchestra</span>
+                <ul class="performers">
+                    <li>Conductor: Marco Orazio Vallone</li>
+                    <li>Orchestra: Friends</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h3 class="orchestra-link-heading">
+            <a href="orchestra.html">Members of the Orchesta &rarr;</a>
+        </h3>
+    </div>
+
+</body>
+
+</html>

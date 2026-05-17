@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Members of the Orchestra</title>
+    <style>
+        /* Alapbeállítások és letisztult betűtípus */
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f8f9fa;
+            color: #212529;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* A tartalom maximális szélessége a jó olvashatóságért */
+        .container {
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Főcím stílusa */
+        h1 {
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 50px;
+            color: #1a1a1a;
+            position: relative;
+        }
+
+        /* Egy kis dekoratív vonal a főcím alatt */
+        h1::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 2px;
+            background-color: #999;
+            margin: 15px auto 0 auto;
+        }
+
+        /* Hangszercsoportok (Szekciók) */
+        .section {
+            margin-bottom: 40px;
+        }
+
+        /* Hangszerek nevei */
+        h2 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #6c757d;
+            margin-bottom: 15px;
+        }
+
+        /* Tagok listája */
+        .member-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        /* Zenészek nevei */
+        .member-list li {
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        /* Finom elválasztó vonal a szekciók között */
+        .section::after {
+            content: '';
+            display: block;
+            width: 150px;
+            height: 1px;
+            background-color: #e0e0e0;
+            margin: 30px auto 0 auto;
+        }
+
+        /* Az utolsó szekció utáni vonalat elrejtjük, mert ott a vissza gomb lesz */
+        .section:last-of-type::after {
+            display: none;
+        }
+
+        /* Vissza gomb konténere és stílusa */
+        .back-link-container {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid #e0e0e0;
+            /* Vonal a zenekar és a gomb között */
+        }
+
+        .back-link {
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #495057;
+            text-decoration: none;
+            transition: color 0.2s ease, border-color 0.2s ease;
+            border-bottom: 1px solid #ced4da;
+            padding-bottom: 4px;
+        }
+
+        .back-link:hover {
+            color: #1a1a1a;
+            border-bottom-color: #1a1a1a;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Members of the Orchestra</h1>
+
+        <div class="section">
+            <h2>Violin I</h2>
+            <ul class="member-list">
+                <li>Regan Ho</li>
+                <li>Olivija Lu</li>
+                <li>Boaz Bisoendial</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Violin II</h2>
+            <ul class="member-list">
+                <li>Wieke Kramer</li>
+                <li>Ada Changlar</li>
+                <li>Carlos Lazarte</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Viola</h2>
+            <ul class="member-list">
+                <li>Dylan Genev</li>
+                <li>Hugo Martinez Perez</li>
+                <li>Amanda Adamczyk</li>
+                <li>Ema Boljevcan</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Cello</h2>
+            <ul class="member-list">
+                <li>Scarlet Waakop Reijers</li>
+                <li>Zsófi Márton</li>
+                <li>Anaelle Couette</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Double Bass</h2>
+            <ul class="member-list">
+                <li>Claudia Velez</li>
+                <li>Ben Carp</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Flute</h2>
+            <ul class="member-list">
+                <li>Margot van Hezel</li>
+                <li>Tsasa Pauko</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Bassoon</h2>
+            <ul class="member-list">
+                <li>Casper Bleichrodt</li>
+                <li>Vicente Borst</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Oboe</h2>
+            <ul class="member-list">
+                <li>Lucía Lánez</li>
+                <li>Lucía Monteagudo</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>French Horn</h2>
+            <ul class="member-list">
+                <li>Runar van Esch</li>
+                <li>Jan Jap</li>
+            </ul>
+        </div>
+
+        <div class="back-link-container">
+            <a href="index.html" class="back-link">&larr; Back to the program list</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
